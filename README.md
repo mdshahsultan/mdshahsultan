@@ -20,7 +20,7 @@
 
 🌐 Learning Microsoft Technologies & Computer Networking
 
-📍 Dhaka, Bangladesh
+📍 Niketan, Tejgaon, Dhaka - 1208, Bangladesh
 
 ---
 
@@ -66,23 +66,33 @@
 
 ### 🔐 Smart Door Lock System
 
-ESP32 Based Password Protected Smart Door Lock
+ESP32-Based Password-Protected Smart Door Lock
+
+Visit: https://wokwi.com/projects/468320170747356161
 
 ### 🌱 Smart Plant Monitoring System
 
 Automatic Soil Moisture Monitoring
 
+Visit: https://wokwi.com/projects/438709538039889921
+
 ### 🌡 IoT Temperature Monitoring
 
 ESP32 + ThingSpeak Cloud
 
+Visit: https://wokwi.com/projects/453479005848666113
+
 ### 🚪 Contactless Doorbell
 
-Arduino Based Touch-Free Doorbell
+Arduino-Based Touch-Free Doorbell
+
+Visit: https://wokwi.com/projects/468320170747356161
 
 ### 💧 Smart Water Level Indicator
 
 Water Level Monitoring System
+
+Visit: https://wokwi.com/projects/438709538039889921
 
 ---
 
@@ -102,7 +112,7 @@ Southeast Computer Club
 
 Jan 2024 — Dec 2024
 
-• Designed banners, posters, certificates and promotional materials.
+• Designed banners, posters, certificates, and promotional materials.
 
 • Worked with executive members during university events.
 
