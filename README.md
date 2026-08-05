@@ -4,7 +4,7 @@
 
 ### IT Officer | IT Support Engineer | Hardware & Networking Enthusiast
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=IT+Support+Engineer;Computer+Hardware+Specialist;Networking+Enthusiast;Windows+Administration;Always+Learning+New+Technologies"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=IT+Officer;IT+Support+Engineer;Computer+Hardware+Specialist;Network+Engineer;Windows+Administration;Always+Learning+New+Technologies"/>
 
 </div>
 
