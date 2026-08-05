@@ -32,8 +32,6 @@ I am passionate about IT Support, Computer Hardware, Networking, Embedded System
 
 📧 Email: mdshahsultanrubel@gmail.com
 
-🔗 LinkedIn:
-[(Add your LinkedIn profile link)](https://www.linkedin.com/in/shahsultanrubel/)
+🔗 LinkedIn: https://www.linkedin.com/in/shahsultanrubel
 
-🌐 Portfolio:
-[(Add your Wokwi/GitHub project links)](https://github.com/mdshahsultan/mdshahsultanrubel/)
+🌐 Portfolio: https://github.com/mdshahsultan/mdshahsultanrubel
