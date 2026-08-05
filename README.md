@@ -1,132 +1,151 @@
-# Hi, I'm Md. Shah Sultan Rubel 👋
+<div align="center">
 
-## IT Officer | IT Support | Hardware & Networking Engineer
+# 👋 Hi, I'm Md. Shah Sultan Rubel
 
-Computer Science & Engineering graduate from Southeast University, Bangladesh.
+### IT Officer | IT Support Engineer | Hardware & Networking Enthusiast
 
-I am passionate about IT Support, Computer Hardware, Windows Administration, Networking, Embedded Systems, and solving technical problems. I enjoy troubleshooting hardware and software issues, configuring networks, and providing reliable technical support while continuously improving my skills.
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=IT+Support+Engineer;Computer+Hardware+Specialist;Networking+Enthusiast;Windows+Administration;Always+Learning+New+Technologies"/>
 
----
-
-## About Me
-
-- 🎓 B.Sc. in Computer Science & Engineering
-- 💻 Interested in IT Support & System Administration
-- 🖥️ Hardware Troubleshooting & PC Maintenance
-- 🌐 Basic Networking & Network Configuration
-- ⚙️ Embedded Systems & IoT Projects
-- 📍 Niketan, Tejgaon, Dhaka - 1208, Bangladesh
+</div>
 
 ---
 
-## Technical Skills
+## 👨‍💻 About Me
+
+🎓 B.Sc. in Computer Science & Engineering
+
+💼 Interested in IT Support, Hardware Troubleshooting, Networking and Windows Administration
+
+🔧 Passionate about solving technical problems
+
+🌐 Learning Microsoft Technologies & Computer Networking
+
+📍 Dhaka, Bangladesh
+
+---
+
+# 🛠 Technical Skills
 
 ### IT Support
-- Hardware Troubleshooting
-- Software Installation
-- Windows Installation & Configuration
-- Driver Installation
-- System Maintenance
-- Printer & Peripheral Setup
 
-### Networking
-- TCP/IP
-- IP Addressing
-- LAN Setup
-- Router Configuration
-- Basic Cisco Packet Tracer
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Hardware](https://img.shields.io/badge/Hardware-Troubleshooting-blue?style=for-the-badge)
+![Networking](https://img.shields.io/badge/Networking-LAN-success?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP/IP-Networking-blue?style=for-the-badge)
+![Printer](https://img.shields.io/badge/Printer-Support-orange?style=for-the-badge)
 
-### Operating Systems
-- Windows 10
-- Windows 11
+---
 
 ### Programming
-- C
-- C++
-- Python (Basic)
-- Dart (Basic)
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart)
+
+---
 
 ### Embedded Systems
-- Arduino
-- ESP32
-- Wokwi Simulator
 
-### Design Tools
-- Adobe Photoshop
-- Adobe Illustrator
-
-### Version Control
-- Git
-- GitHub
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino)
+![ESP32](https://img.shields.io/badge/ESP32-IoT-red?style=for-the-badge)
+![Wokwi](https://img.shields.io/badge/Wokwi-Simulator-purple?style=for-the-badge)
 
 ---
 
-## Tools
+### Tools
 
-- Visual Studio Code
-- Arduino IDE
-- Cisco Packet Tracer
-- Android Studio
-- Git
-- GitHub
-- Wokwi
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code)
+![Packet Tracer](https://img.shields.io/badge/Cisco-Packet_Tracer-blue?style=for-the-badge)
 
 ---
 
-## Projects
+# 🚀 Featured Projects
 
-### Smart Door Lock System
-Password-based smart door lock using ESP32, Keypad, LCD, Servo Motor, and Buzzer.
+### 🔐 Smart Door Lock System
 
-### Smart Plant Monitoring System
-Monitors soil moisture and controls irrigation automatically.
+ESP32 Based Password Protected Smart Door Lock
 
-### IoT Temperature & Humidity Monitoring
-ESP32 with ThingSpeak cloud monitoring.
+### 🌱 Smart Plant Monitoring System
 
-### Contactless Doorbell
-Touch-free doorbell using Arduino.
+Automatic Soil Moisture Monitoring
 
-### Smart Water Level Indicator
-Water level monitoring system using sensors.
+### 🌡 IoT Temperature Monitoring
 
----
+ESP32 + ThingSpeak Cloud
 
-## Experience
+### 🚪 Contactless Doorbell
 
-### Sub Executive & Graphic Designer
-**Southeast Computer Club**
-**January 2024 – December 2024**
+Arduino Based Touch-Free Doorbell
 
-- Designed banners, posters, certificates, ID cards, and social media graphics.
-- Worked with executive members during university events.
-- Assisted in organizing technical programs and promotional campaigns.
+### 💧 Smart Water Level Indicator
+
+Water Level Monitoring System
 
 ---
 
-## Certifications
+# 📜 Certifications
 
-- Adobe Illustrator Course From Scratch — Eduonix Learning Solutions (2021)
+🏆 Adobe Illustrator Course From Scratch
 
----
-
-## Currently Learning
-
-- Windows Administration
-- Computer Networking
-- IT Support
-- Microsoft Technologies
+Eduonix Learning Solutions
 
 ---
 
-## Contact
+# 💼 Experience
 
-📧 Email: mdshahsultanrubel@gmail.com
+## Sub Executive & Graphic Designer
 
-🔗 LinkedIn: https://www.linkedin.com/in/shahsultanrubel
+Southeast Computer Club
 
-💼 GitHub: https://github.com/mdshahsultan
+Jan 2024 — Dec 2024
+
+• Designed banners, posters, certificates and promotional materials.
+
+• Worked with executive members during university events.
+
+• Assisted in organizing technical programs.
 
 ---
 
-> "Always willing to learn new technologies and contribute to an organization's IT infrastructure through reliable technical support and continuous improvement."
+# 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=mdshahsultan&show_icons=true&theme=tokyonight)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=mdshahsultan&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=mdshahsultan&layout=compact&theme=tokyonight)
+
+---
+
+# 📈 Visitor Count
+
+![](https://komarev.com/ghpvc/?username=mdshahsultan&color=blue)
+
+---
+
+# 📫 Contact Me
+
+📧 Email
+
+mdshahsultanrubel@gmail.com
+
+💼 LinkedIn
+
+https://linkedin.com/in/shahsultanrubel
+
+🌐 GitHub
+
+https://github.com/mdshahsultan
+
+---
+
+<div align="center">
+
+### ⭐ Thank you for visiting my profile ⭐
+
+*"Dedicated to providing reliable IT support and continuously learning modern technologies."*
+
+</div>
