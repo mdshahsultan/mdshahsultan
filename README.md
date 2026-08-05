@@ -15,7 +15,7 @@ I am passionate about IT Support, Computer Hardware, Windows Administration, Net
 - 🖥️ Hardware Troubleshooting & PC Maintenance
 - 🌐 Basic Networking & Network Configuration
 - ⚙️ Embedded Systems & IoT Projects
-- 📍 Dhaka, Bangladesh
+- 📍 Niketan, Tejgaon, Dhaka - 1208, Bangladesh
 
 ---
 
@@ -123,11 +123,9 @@ Water level monitoring system using sensors.
 
 📧 Email: mdshahsultanrubel@gmail.com
 
-🔗 LinkedIn:
-(Add your LinkedIn URL)
+🔗 LinkedIn: https://www.linkedin.com/in/shahsultanrubel
 
-💼 GitHub:
-https://github.com/mdshahsultan
+💼 GitHub: https://github.com/mdshahsultan
 
 ---
 
