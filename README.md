@@ -166,12 +166,6 @@ An ESP32-based IoT monitoring system using ThingSpeak Cloud.
 
 View Project on Wokwi: https://wokwi.com/projects/453479005848666113
 
-### 🚪 Contactless Doorbell
-
-Arduino-Based Touch-Free Doorbell
-
-View Project on Wokwi: https://wokwi.com/projects/468320170747356161
-
 ### 📡 Ultrasonic Object Detection System
 
 An Arduino-based distance and object detection project using an ultrasonic sensor.
@@ -182,7 +176,7 @@ An Arduino-based distance and object detection project using an ultrasonic senso
 
 • Displayed and monitored distance information.
 
-View Project on Wokwi: https://wokwi.com/projects/438709538039889921
+View Project on Wokwi: https://wokwi.com/projects/456819238005904385
 
 ---
 
