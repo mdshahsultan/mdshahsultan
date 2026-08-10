@@ -98,9 +98,15 @@ Visit: https://wokwi.com/projects/438709538039889921
 
 # 📜 Certifications
 
-🏆 Adobe Illustrator Course From Scratch
+🏆 Industrial Training on Networking (Grade A+)
 
-Eduonix Learning Solutions
+Tech Valley | Dec 2021 – Mar 2022
+Location: Joydebpur, Gazipur
+
+🏆 Learn Adobe Illustrator Course From Scratch
+
+Eduonix Learning Solutions | April 2021
+Location: MIDC Industrial Area, Navi Mumbai, Maharashtra, India
 
 ---
 
