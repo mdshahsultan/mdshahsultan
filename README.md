@@ -22,41 +22,109 @@ I am passionate about solving technical problems, supporting users, maintaining 
 
 ---
 
+# 💼 Professional Experience
+
+### IT Support Executive
+
+Scorpio Corporation
+January 2026 – Present | Banani, Dhaka
+
+Installed and configured Windows operating systems and office software.
+Diagnosed and resolved hardware, software, and peripheral device issues.
+Installed and maintained printers and network devices.
+Performed preventive maintenance of office computers.
+Configured email accounts and network connectivity.
+Maintained the company website and technical systems.
+Provided day-to-day technical support to ensure uninterrupted operations.
+
+---
+
+# 🎓 Education
+
+### Bachelor of Science (BSc) in Computer Science & Engineering
+
+Southeast University, Bangladesh
+2026 | CGPA: 3.17 / 4.00
+Coursework Completed | Research Ongoing
+
+### Diploma in Engineering – Computer Technology
+
+Anowara Polytechnic Institute, Dinajpur
+2021 | CGPA: 3.87 / 4.00
+
+### Secondary School Certificate (SSC) – Science
+
+Gaibandha Gov’t Boys’ High School
+2017 | GPA: 3.95 / 5.00
+
+### Junior School Certificate (JSC)
+
+Gaibandha Gov’t Boys’ High School
+2014 | GPA: 4.39 / 5.00
+
+---
+
 # 🛠 Technical Skills
 
-### IT Support
+### 💻 IT Support & Hardware
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Hardware](https://img.shields.io/badge/Hardware-Troubleshooting-blue?style=for-the-badge)
-![Networking](https://img.shields.io/badge/Networking-LAN-success?style=for-the-badge)
-![TCP/IP](https://img.shields.io/badge/TCP/IP-Networking-blue?style=for-the-badge)
-![Printer](https://img.shields.io/badge/Printer-Support-orange?style=for-the-badge)
+![Windows](https://img.shields.io/badge/WINDOWS-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Hardware](https://img.shields.io/badge/HARDWARE-555555?style=for-the-badge)
+![Troubleshooting](https://img.shields.io/badge/TROUBLESHOOTING-0078D4?style=for-the-badge)
+![Desktop](https://img.shields.io/badge/DESKTOP_SUPPORT-555555?style=for-the-badge)
+![Laptop](https://img.shields.io/badge/LAPTOP_SUPPORT-0078D4?style=for-the-badge)
+![Printer](https://img.shields.io/badge/PRINTER_SUPPORT-555555?style=for-the-badge)
+![Preventive Maintenance](https://img.shields.io/badge/PREVENTIVE_MAINTENANCE-0078D4?style=for-the-badge)
+![Software Installation](https://img.shields.io/badge/SOFTWARE_INSTALLATION-555555?style=for-the-badge)
 
----
+### 🌐 Networking
 
-### Programming
+![LAN](https://img.shields.io/badge/LAN_CONFIGURATION-0078D4?style=for-the-badge)
+![Router](https://img.shields.io/badge/ROUTER_CONFIGURATION-555555?style=for-the-badge)
+![Switch](https://img.shields.io/badge/SWITCH_CONFIGURATION-0078D4?style=for-the-badge)
+![IP Addressing](https://img.shields.io/badge/IP_ADDRESSING-555555?style=for-the-badge)
+![Network Troubleshooting](https://img.shields.io/badge/NETWORK_TROUBLESHOOTING-0078D4?style=for-the-badge)
+![Cisco Packet Tracer](https://img.shields.io/badge/CISCO_PACKET_TRACER-555555?style=for-the-badge)
+![Network Devices](https://img.shields.io/badge/NETWORK_DEVICES-0078D4?style=for-the-badge)
+![Email Configuration](https://img.shields.io/badge/EMAIL_CONFIGURATION-555555?style=for-the-badge)
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart)
+### 🪟 Operating Systems & Office
 
----
+![Windows 10](https://img.shields.io/badge/WINDOWS_10-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Windows 11](https://img.shields.io/badge/WINDOWS_11-555555?style=for-the-badge&logo=windows&logoColor=white)
+![MS Word](https://img.shields.io/badge/MS_WORD-0078D4?style=for-the-badge&logo=microsoftword&logoColor=white)
+![MS Excel](https://img.shields.io/badge/MS_EXCEL-555555?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![MS PowerPoint](https://img.shields.io/badge/MS_POWERPOINT-0078D4?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+![Driver Installation](https://img.shields.io/badge/DRIVER_INSTALLATION-555555?style=for-the-badge)
 
-### Embedded Systems
+### 🔌 Embedded Systems & IoT
 
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino)
-![ESP32](https://img.shields.io/badge/ESP32-IoT-red?style=for-the-badge)
-![Wokwi](https://img.shields.io/badge/Wokwi-Simulator-purple?style=for-the-badge)
+![ESP32](https://img.shields.io/badge/ESP32-0078D4?style=for-the-badge&logo=espressif&logoColor=white)
+![Arduino UNO](https://img.shields.io/badge/ARDUINO_UNO-555555?style=for-the-badge&logo=arduino&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/ARDUINO_IDE-0078D4?style=for-the-badge&logo=arduino&logoColor=white)
+![ThingSpeak](https://img.shields.io/badge/THINGSPEAK-555555?style=for-the-badge)
+![Basic IoT](https://img.shields.io/badge/BASIC_IOT-0078D4?style=for-the-badge)
 
----
+### 🌐 Web Technologies
 
-### Tools
+![HTML](https://img.shields.io/badge/HTML-0078D4?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-555555?style=for-the-badge&logo=css3&logoColor=white)
+![WordPress](https://img.shields.io/badge/WORDPRESS-0078D4?style=for-the-badge&logo=wordpress&logoColor=white)
+![Website Maintenance](https://img.shields.io/badge/WEBSITE_MAINTENANCE-555555?style=for-the-badge)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code)
-![Packet Tracer](https://img.shields.io/badge/Cisco-Packet_Tracer-blue?style=for-the-badge)
+### 🎨 Design Tools
+
+![Adobe Photoshop](https://img.shields.io/badge/PHOTOSHOP-0078D4?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/ILLUSTRATOR-555555?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+
+### 📋 Professional Skills
+
+![IT Support](https://img.shields.io/badge/IT_SUPPORT-0078D4?style=for-the-badge)
+![Help Desk](https://img.shields.io/badge/HELP_DESK-555555?style=for-the-badge)
+![Technical Documentation](https://img.shields.io/badge/TECHNICAL_DOCUMENTATION-0078D4?style=for-the-badge)
+![Problem Solving](https://img.shields.io/badge/PROBLEM_SOLVING-555555?style=for-the-badge)
+![User Support](https://img.shields.io/badge/USER_SUPPORT-0078D4?style=for-the-badge)
+![IT Maintenance](https://img.shields.io/badge/IT_MAINTENANCE-555555?style=for-the-badge)
 
 ---
 
