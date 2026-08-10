@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Md. Shah Sultan Rubel
 
-### IT Support Engineer | IT Support Executive | Hardware & Network Support
+### IT Support Engineer | IT Support Executive | Hardware & Network Engineer
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=IT+Support+Engineer;IT+Support+Executive;Hardware+and+Network+Engineer;Always+Learning+New+Technologies"/>
 
