@@ -132,19 +132,37 @@ Gaibandha Gov’t Boys’ High School
 
 ### 🔐 Smart Door Lock System Using ESP32
 
-A password-protected smart door lock system using ESP32, keypad, servo motor, and LCD. Implemented keypad-based password authentication. Controlled the door locking mechanism using a servo motor. Participated in system design, implementation, testing, and presentation.
+A password-protected smart door lock system using ESP32, keypad, servo motor, and LCD.
+
+• Implemented keypad-based password authentication. 
+
+• Controlled the door locking mechanism using a servo motor. 
+
+• Participated in system design, implementation, testing, and presentation.
 
 View Project on Wokwi: https://wokwi.com/projects/468320170747356161
 
 ### 🌱 Smart Plant Monitoring System Using Arduino
 
-An IoT-based plant monitoring system designed to monitor soil conditions and environmental parameters. Monitored soil conditions for smart agriculture. Used Arduino-based sensors for environmental monitoring. Designed the system for real-time plant condition monitoring.
+An IoT-based plant monitoring system designed to monitor soil conditions and environmental parameters.
+
+• Monitored soil conditions for smart agriculture. 
+
+• Used Arduino-based sensors for environmental monitoring. 
+
+• Designed the system for real-time plant condition monitoring.
 
 View Project on Wokwi: https://wokwi.com/projects/438709538039889921
 
 ### 🌡 IoT-Based Temperature & Humidity Monitoring
 
-An ESP32-based IoT monitoring system using ThingSpeak Cloud. Collected temperature and humidity data. Uploaded sensor data to ThingSpeak. Enabled real-time data visualization through the cloud platform.
+An ESP32-based IoT monitoring system using ThingSpeak Cloud.
+
+• Collected temperature and humidity data. 
+
+• Uploaded sensor data to ThingSpeak. 
+
+• Enabled real-time data visualization through the cloud platform.
 
 View Project on Wokwi: https://wokwi.com/projects/453479005848666113
 
@@ -156,39 +174,96 @@ View Project on Wokwi: https://wokwi.com/projects/468320170747356161
 
 ### 📡 Ultrasonic Object Detection System
 
-An Arduino-based distance and object detection project using an ultrasonic sensor. Implemented real-time distance measurement. Used an ultrasonic sensor for object detection. Displayed and monitored distance information.
+An Arduino-based distance and object detection project using an ultrasonic sensor.
+
+• Implemented real-time distance measurement. 
+
+• Used an ultrasonic sensor for object detection. 
+
+• Displayed and monitored distance information.
 
 View Project on Wokwi: https://wokwi.com/projects/438709538039889921
 
 ---
 
+# 🏫 Leadership & Campus Involvement
+
+## Sub Executive
+
+Southeast Computer Club, Southeast University
+January 2024 – December 2024
+
+• Installed Windows and required software.
+
+• Troubleshot desktop and laptop computers.
+
+• Configured printers and office devices.
+
+• Assisted with basic network troubleshooting.
+
+• Coordinated technical support during university events.
+
+## 🏆 Certificate of Appreciation
+
+Recognized for outstanding dedication and service as Sub Executive.
+
+---
+
 # 📜 Certifications
 
-🏆 Industrial Training on Networking (Grade A+)
+🏆 Industrial Training on Networking – Grade A+
 
-Tech Valley | Dec 2021 – Mar 2022
+Tech Valley | December 2021 – March 2022
+
 Location: Joydebpur, Gazipur
 
 🏆 Learn Adobe Illustrator Course From Scratch
 
 Eduonix Learning Solutions | April 2021
+
 Location: MIDC Industrial Area, Navi Mumbai, Maharashtra, India
 
 ---
 
-# 💼 Experience
+# 🌐 Languages
 
-## Sub Executive & Graphic Designer
+Bangla: Native Proficiency
 
-Southeast Computer Club
+English: Professional Working Proficiency
 
-Jan 2024 — Dec 2024
+---
 
-• Designed banners, posters, certificates, and promotional materials.
+# 📊 Core Competencies
 
-• Worked with executive members during university events.
+IT Support.
+Hardware Troubleshooting.
+Windows Administration.
+Network Troubleshooting.
+LAN Configuration.
+Router & Switch Configuration.
+Printer Support.
+Software Installation.
+Technical Documentation.
+Preventive Maintenance.
+Problem Solving.
+User Support.
+Basic IoT & Embedded Systems.
 
-• Assisted in organizing technical programs.
+---
+
+# 📫 Contact
+
+Md. Shah Sultan Rubel
+
+📧 Email: mdshahsultanrubel@gmail.com
+
+📱 Phone: +880 1773 648799
+
+💼 LinkedIn: https://linkedin.com/in/shahsultanrubel
+
+💻 GitHub: https://github.com/mdshahsultan
+
+📍 Niketan, Dhaka-1208, Bangladesh
 
 ---
 
@@ -205,22 +280,6 @@ Jan 2024 — Dec 2024
 # 📈 Visitor Count
 
 ![](https://komarev.com/ghpvc/?username=mdshahsultan&color=blue)
-
----
-
-# 📫 Contact Me
-
-📧 Email
-
-mdshahsultanrubel@gmail.com
-
-💼 LinkedIn
-
-https://linkedin.com/in/shahsultanrubel
-
-🌐 GitHub
-
-https://github.com/mdshahsultan
 
 ---
 
