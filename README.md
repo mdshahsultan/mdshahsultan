@@ -247,17 +247,17 @@ Basic IoT & Embedded Systems.
 
 # 📫 Contact
 
-Md. Shah Sultan Rubel
-
-📧 Email: mdshahsultanrubel@gmail.com
+## Md. Shah Sultan Rubel
 
 📱 Phone: +880 1773 648799
 
-💼 LinkedIn: https://linkedin.com/in/shahsultanrubel
+📍 Niketan, Dhaka-1208, Bangladesh
+
+📧 Email: mdshahsultanrubel@gmail.com
 
 💻 GitHub: https://github.com/mdshahsultan
 
-📍 Niketan, Dhaka-1208, Bangladesh
+💼 LinkedIn: https://linkedin.com/in/shahsultanrubel
 
 ---
 
