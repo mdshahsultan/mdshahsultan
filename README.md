@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Md. Shah Sultan Rubel
 
-### IT Officer | IT Support Engineer | Hardware & Network Engineer
+### IT Support Engineer | IT Support Executive | Hardware & Network Support
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=IT+Officer;IT+Support+Engineer;Computer+Hardware+Specialist;Network+Engineer;Windows+Administration;Always+Learning+New+Technologies"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=IT+Support+Engineer;IT+Support+Executive;Hardware+and+Network+Engineer;Always+Learning+New+Technologies"/>
 
 </div>
 
