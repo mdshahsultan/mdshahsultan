@@ -130,35 +130,35 @@ Gaibandha Gov’t Boys’ High School
 
 # 🚀 Featured Projects
 
-### 🔐 Smart Door Lock System
+### 🔐 Smart Door Lock System Using ESP32
 
-ESP32-Based Password-Protected Smart Door Lock
+A password-protected smart door lock system using ESP32, keypad, servo motor, and LCD. Implemented keypad-based password authentication. Controlled the door locking mechanism using a servo motor. Participated in system design, implementation, testing, and presentation.
 
-Visit: https://wokwi.com/projects/468320170747356161
+View Project on Wokwi: https://wokwi.com/projects/468320170747356161
 
-### 🌱 Smart Plant Monitoring System
+### 🌱 Smart Plant Monitoring System Using Arduino
 
-Automatic Soil Moisture Monitoring
+An IoT-based plant monitoring system designed to monitor soil conditions and environmental parameters. Monitored soil conditions for smart agriculture. Used Arduino-based sensors for environmental monitoring. Designed the system for real-time plant condition monitoring.
 
-Visit: https://wokwi.com/projects/438709538039889921
+View Project on Wokwi: https://wokwi.com/projects/438709538039889921
 
-### 🌡 IoT Temperature Monitoring
+### 🌡 IoT-Based Temperature & Humidity Monitoring
 
-ESP32 + ThingSpeak Cloud
+An ESP32-based IoT monitoring system using ThingSpeak Cloud. Collected temperature and humidity data. Uploaded sensor data to ThingSpeak. Enabled real-time data visualization through the cloud platform.
 
-Visit: https://wokwi.com/projects/453479005848666113
+View Project on Wokwi: https://wokwi.com/projects/453479005848666113
 
 ### 🚪 Contactless Doorbell
 
 Arduino-Based Touch-Free Doorbell
 
-Visit: https://wokwi.com/projects/468320170747356161
+View Project on Wokwi: https://wokwi.com/projects/468320170747356161
 
-### 💧 Smart Water Level Indicator
+### 📡 Ultrasonic Object Detection System
 
-Water Level Monitoring System
+An Arduino-based distance and object detection project using an ultrasonic sensor. Implemented real-time distance measurement. Used an ultrasonic sensor for object detection. Displayed and monitored distance information.
 
-Visit: https://wokwi.com/projects/438709538039889921
+View Project on Wokwi: https://wokwi.com/projects/438709538039889921
 
 ---
 
