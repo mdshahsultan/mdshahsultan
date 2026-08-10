@@ -267,6 +267,12 @@ Md. Shah Sultan Rubel
 
 ---
 
+# ⭐ Career Goal
+
+To build a professional career in IT Support and Infrastructure, where I can apply my knowledge of hardware, Windows systems, networking, and technical support while continuously developing my skills and contributing to reliable IT operations.
+
+---
+
 # 📊 GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=mdshahsultan&show_icons=true&theme=tokyonight)
@@ -287,6 +293,6 @@ Md. Shah Sultan Rubel
 
 ### ⭐ Thank you for visiting my profile ⭐
 
-*"Dedicated to providing reliable IT support and continuously learning modern technologies."*
+*"Dedicated to providing reliable IT support, solving technical problems, and continuously learning modern technologies."*
 
 </div>
