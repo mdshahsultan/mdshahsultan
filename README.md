@@ -12,15 +12,13 @@
 
 ## 👨‍💻 About Me
 
-🎓 B.Sc. in Computer Science & Engineering
+I am a Computer Science & Engineering graduate with hands-on experience in IT Support, Hardware Troubleshooting, Windows Administration, Networking, Printer Support, and Technical Maintenance.
 
-💼 Interested in IT Support, Hardware Troubleshooting, Networking and Windows Administration
+Currently working as an IT Support Executive at Scorpio Corporation, where I provide day-to-day technical support, troubleshoot hardware and software issues, configure network and email connectivity, maintain printers and network devices, and support the company's technical operations.
 
-🔧 Passionate about solving technical problems
+I also have practical experience with Arduino, ESP32, IoT systems, ThingSpeak, WordPress, and basic web technologies through academic and personal projects.
 
-🌐 Learning Microsoft Technologies & Computer Networking
-
-📍 Niketan, Tejgaon, Dhaka - 1208, Bangladesh
+I am passionate about solving technical problems, supporting users, maintaining reliable IT environments, and continuously improving my technical skills.
 
 ---
 
